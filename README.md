@@ -3,7 +3,7 @@
 **Symbiosis Institute of Technology, Nagpur**  
 **Academic Year:** 2026–27 | **Semester:** I  
 **Batch:** 2026–30 | **Credits:** 4  
-**Course Code:** TEE7300P / 0705210101  
+**Course Code:** TEE7300 / 0705210101  
 **Course Coordinator:** Dr. Monali Gulhane
 
 ## About the Repository
