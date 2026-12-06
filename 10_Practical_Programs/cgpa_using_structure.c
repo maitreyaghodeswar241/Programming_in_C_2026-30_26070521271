@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 // Define a simple structure for Student
-struct Student {
+struct student {
 	char name[50];
 	float marks1, marks2, marks3, marks4, marks5;
 	float cgpa;
@@ -32,7 +32,7 @@ void printClass(  float cgpa   ) {
 }
 
 int main() {
-	struct Student s;
+	struct student s;
 	fgets(s.name, sizeof(s.name), stdin);
 	scanf("%f %f %f %f %f", &s.marks1, &s.marks2, &s.marks3, &s.marks4, &s.marks5);
 	s.cgpa = getCGPA(s.marks1, s.marks2, s.marks3, s.marks4, s.marks5);
