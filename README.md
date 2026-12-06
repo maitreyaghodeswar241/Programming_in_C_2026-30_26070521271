@@ -8,14 +8,14 @@
 
 ## About the Repository
 
-This repository contains C source-code files for the **Programming in C** laboratory practicals. Programs are organized by programming topic so that related concepts can be found easily. Each source file can be opened, reviewed, compiled, and executed independently.
+This repository contains C source-code files for the **Programming in C** laboratory practicals. The original `01_Basic_Programs` and `02_Operators` folders are retained as they were. The remaining practical files are organized into topic-based folders for easier navigation.
 
 ## Repository Structure
 
 | Folder | Contents |
 |---|---|
-| [01_Basic_Programs](01_Basic_Programs/) | Introductory C programs |
-| [02_Operators](02_Operators/) | Arithmetic, logical, and relational operators |
+| [01_Basic_Programs](01_Basic_Programs/) | Original introductory program files |
+| [02_Operators](02_Operators/) | Original arithmetic, logical, relational, and greatest-of-three examples |
 | [03_Branching_Statements](03_Branching_Statements/) | Conditional and switch-case programs |
 | [04_Looping_Statements](04_Looping_Statements/) | Programs using loops |
 | [05_Arrays_and_Matrices](05_Arrays_and_Matrices/) | Array and matrix operations |
@@ -27,21 +27,22 @@ This repository contains C source-code files for the **Programming in C** labora
 | [11_Course_Materials](11_Course_Materials/) | Course notes and PDF materials |
 | [12_Viva_Questions](12_Viva_Questions/) | Viva questions and revision resources |
 
-## Program Index
+## Practical Programs
 
 ### 01 – Basic Programs
 
-No separate introductory program is currently included. The existing arithmetic program is listed under **02 – Operators** because it demonstrates arithmetic operators.
+The original contents of this folder have been retained unchanged.
 
 ### 02 – Operators
 
+The original contents of this folder have been retained unchanged:
 - [Arithmetic Operations](02_Operators/01_arithmetic_operations.c)
 - [Logical Operators](02_Operators/02_logical_operators.c)
 - [Relational Operators](02_Operators/03_relational_operators.c)
+- [Greatest of Three Numbers](02_Operators/04_greatest_of_three.c)
 
 ### 03 – Branching Statements
 
-- [Greatest of Three Numbers](03_Branching_Statements/01_greatest_of_three.c)
 - [Weekday Using Switch-Case](03_Branching_Statements/02_weekday_switch_case.c)
 - [Check Whether a Number Is Within a Range](03_Branching_Statements/03_check_given_integer.c)
 - [Roots of a Quadratic Equation](03_Branching_Statements/04_quadratic_equation_roots.c)
@@ -114,8 +115,9 @@ No viva question documents are currently included.
 
 ## Notes
 
-- Programs are grouped by their main programming topic. Some programs demonstrate more than one concept.
-- The source-code contents are preserved during folder organization.
+- The first two folders are retained in their original form.
+- The remaining practical files are grouped by their main programming topic.
+- Some programs demonstrate more than one concept.
 - New practicals, course materials, and viva resources can be added to the corresponding folders as they become available.
 
 ---
