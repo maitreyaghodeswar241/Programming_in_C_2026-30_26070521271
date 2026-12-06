@@ -86,7 +86,15 @@ No storage-class source file is currently included. This folder is reserved for 
 
 ### 11 – Course Materials
 
-No course notes or PDF materials are currently included.
+# Storage Classes
+
+This folder is reserved for C programs demonstrating storage classes:
+
+- `auto`
+- `extern`
+- `static`
+- `register`
+
 
 ### 12 – Viva Questions
 
@@ -112,13 +120,6 @@ No viva question documents are currently included.
    ```bash
    gcc path/to/program.c -o program -lm
    ```
-
-## Notes
-
-- The first two folders are retained in their original form.
-- The remaining practical files are grouped by their main programming topic.
-- Some programs demonstrate more than one concept.
-- New practicals, course materials, and viva resources can be added to the corresponding folders as they become available.
 
 ---
 
